@@ -1,0 +1,352 @@
+{
+  "": "",
+  "apiErrors": {
+    "userNotFound": "User not found",
+    "invalidLogin": "Invalid login",
+    "invalidPassword": "Invalid password",
+    "userExists": "User already registered",
+    "recoveryCodeNotFound": "Recovery code not found for this email",
+    "recoveryCodeProviderIncorrect": "Provided recovery code is incorrect",
+    "incorrectData": "Incorrect data",
+    "undefined": "Unknown error"
+  },
+  "header": {
+    "courses": "Courses",
+    "services": "Services",
+    "aboutus": "About Us",
+    "certificates": "Certificates",
+    "feeds": "Reviews",
+    "contacts": "Contacts",
+    "logout": "Logout"
+  },
+  "auth": {
+    "email": "Email",
+    "password": "Password",
+    "forgot_password": "Forgot password?",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, consectetur adipiscing elit.",
+    "login": "Log in",
+    "login_second": "Login",
+    "register": "Register",
+    "create_account": "Create account",
+    "continue": "Continue",
+    "continue_without_account": "Continue without registration",
+    "success_registration": "Registration successful",
+    "confirm_password": "Confirm password",
+    "account_type": "Account type",
+    "account_type_placeholder": "Select account type",
+    "company_name": "Company name",
+    "full_name": "Full name",
+    "age": "Age",
+    "country": "Country",
+    "activity_area": "Area of activity",
+    "choose_country": "Select a country from the list",
+    "no_choose": "Not specified",
+    "phone": "Phone number",
+    "success_registration_title": "Thank you for choosing our platform!",
+    "go_to_profile": "Go to profile",
+    "go_to_main": "Go to home"
+  },
+  "confirm_email": {
+    "title": "Confirm your Email",
+    "registration_code_sent": "A code was sent to your email <b>{{email}}</b> to confirm your registration.",
+    "no_letter": "Didn't receive the email?",
+    "resend": "Resend",
+    "confirm_email_button": "Confirm your Email"
+  },
+  "new_email": {
+    "title": "New email",
+    "enter_new_email": "Enter new email",
+    "send_code": "Send code"
+  },
+  "errors": {
+    "required": "Fill in, please, this field",
+    "optionality": "Fill in, please, this field",
+    "email": "Incorrect email",
+    "confirm_password": "Passwords do not match",
+    "code_6_digits": "The code must consist of 6 digits",
+    "password_match": "Passwords do not match"
+  },
+  "resetPassword": {
+    "change_password": "Change password",
+    "enter_new_password_description": "Please enter your new password.",
+    "new_password": "New password",
+    "enter_new_password": "Enter new password",
+    "confirm_password_label": "Confirm password",
+    "enter_confirm_password": "Enter new password again",
+    "change_password_button": "Change password",
+    "enter_email_for_reset": "Enter the email address you used during registration.",
+    "reset_password": "Reset password",
+    "your_email": "Your email",
+    "password_changed_successfully": "Your password has been changed successfully!",
+    "reset_code_sent": "A code was sent to your email <b>{{email}}</b> to verify reset of password."
+  },
+  "account": {
+    "my_profile": "My profile",
+    "my_courses": "My courses",
+    "favorites": "Favorites",
+    "my_certificates": "My certificates",
+    "subscriptions": "Subscriptions",
+    "personal_offers": "Personal offers",
+    "logout": "Logout",
+    "feedback": "Feedback",
+    "calendar": "Calendar",
+    "questionary": {
+      "title": "Hello!",
+      "description": "I'm Tetiana Verbitska, founder of our online platform... Please tell us more about yourself.",
+      "learn_from": "How did you learn about the site?",
+      "write_own": "Write your own",
+      "strong_sides": "Describe your strengths",
+      "improve": "Which personal qualities would you like to improve?"
+    },
+    "certificates": {
+      "empty_title": "You currently have no certificates",
+      "empty_description": "Lorem ipsum dolor sit amet, consectetur."
+    },
+    "courses": {
+      "empty_title": "You currently have no courses",
+      "empty_description": "Lorem ipsum dolor sit amet, consectetur.",
+      "videos_completed": "{{completed}}/{{total}} videos completed",
+      "modules":{
+        "description": "Description",
+        "work_book": "Workbook",
+        "test": "Test",
+        "questions": "Questions for self-reflection",
+        "materials": "Materials",        "modals":{
+          "option": "Option {{count}}",
+          "not_passed": "Test failed!",
+          "passed": "Test passed!",
+          "result": "Your result: {{count}}%",
+          "again": "Pass again",
+          "plan_title": "Plan lorem ipsum dolor",
+          "plan_steps": "Plan steps",
+          "plan_next_step": "Plan next step",
+          "test_result_title": "Test Results",
+          "test_result_description": "Here are your test results. You need at least 70% to pass the test."
+        }
+      },
+      "modals": {
+        "start_modal": {
+          "question_1": "What are your expectations from taking the course?",
+          "question_2": "How did you find out about this course?",
+          "question_3": "What is your current level of knowledge on this topic?",
+          "question_4": "What specific knowledge and skills do you wish to acquire?",
+          "question_5": "How will you apply the acquired knowledge and skills?"
+        },
+        "completed_modal": {
+          "question_1": "How well did the course meet your expectations and goals?",
+          "question_2": "What knowledge or skills did you gain during the course that you can already apply in practice?",
+          "question_3": "What did you like the most about the learning process (format, materials, delivery)?",
+          "question_4": "Which aspects of the course need improvement or additional content?",
+          "question_5": "Would you recommend this course to others? If so, why?"
+        },        "completed_success_modal": {
+            "congratulations": "Congratulations on completing the course!",
+            "subtitle": "Lorem ipsum dolor sit amet, consectetur.",
+            "description": "The certificate for completing the course will be added to your personal account under Certificates",
+            "leave_review": "Leave a review"
+        },        "review_modal": {
+            "title": "Leave a Review",
+            "description": "Please share your experience with this course. Your feedback helps other students.",
+            "question": "How would you rate this course overall? Please share your thoughts and experience.",
+            "rating_label": "Overall Rating",
+            "submit": "Submit Review",
+            "success_message": "Thank you for your review! Your feedback has been submitted successfully."
+        }
+      }
+    },
+    "wishlist": {
+      "title": "Wish List",
+      "empty_title": "Your wish list is empty",
+      "empty_description": "Lorem ipsum dolor sit amet, consectetur."
+    },
+    "edit": {
+      "name": "Name",
+      "name_placeholder": "Enter your name",
+      "description": "Description",
+      "phone": "Phone",
+      "country": "Country",
+      "country_placeholder": "Your country",
+      "activity_area": "Area of Activity",
+      "activity_area_placeholder": "Your area of activity"
+    },
+    "edit_profile": "Edit Profile",
+    "change_password": "Change Password",
+    "delete_photo": "Delete Photo"
+  },
+  "catalogue": {
+    "main_block": {
+      "title": "Lorem ipsum dolor",
+      "description": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."
+    },
+    "catalogue_block": {
+      "our_course": "Our courses",
+      "categories": "Categories",
+      "show_more": "Show more",
+      "courses_shown": "Shown {{from}} - {{to}} courses out of {{total}}",
+      "not_found": "No courses for current filter found"
+    }
+  },
+  "Physical": "Individual",
+  "Legal": "Legal entity",
+  "Education": "Education",
+  "Healthcare": "Healthcare",
+  "Finance": "Finance and Banking",
+  "Sales": "Trade and Sales",
+  "IT": "Information Technology (IT)",
+  "Manufacturing": "Manufacturing",
+  "Transportation": "Transportation and Logistics",
+  "Energy": "Energy",
+  "Construction": "Construction",
+  "ArtAndCulture": "Art and Culture",
+  "RestaurantBusiness": "Restaurant business",
+  "Tourism": "Tourism",
+  "Law": "Law",
+  "MarketingAndAdvertising": "Marketing and Advertising",
+  "ScienceAndResearch": "Science and Research",
+  "Friends": "Friends",
+  "SocialNetworks": "Social networks",
+  "Google": "Google",
+  "Other": "Other",
+  "general": {
+    "back": "Back",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "more": "More",
+    "catalog": "Catalog",
+    "send": "Send",
+    "skip": "Skip",
+    "download": "Download",
+    "continue": "Continue",
+    "save": "Save",
+    "close": "Close",
+    "delete": "Delete",
+    "yes": "Yes",
+    "no": "No",
+    "your_message": "Your message",
+    "apply": "Apply",
+    "reset": "Reset"
+  },
+  "banner": {
+    "title": "Lorem ipsum dolor sit amet",
+    "description": "Interdum velit laoreet id donec ultrices tincidunt arcu. Tincidunt tortor aliquam nulla facilisi cras fermentum odio eu.",
+    "button": "Lorem ipsum"
+  },
+  "feedback_modal": {
+    "name": "Your name",
+    "email": "Your email",
+    "message": "Your message"
+  },
+  "thank_modal": {
+    "thank-you": "Thank you!",
+    "thank-you-text": "Lorem ipsum dolor sit amet, consectetur.",
+    "thank-you-title": "Lorem ipsum dolor sit amet, consectetur."
+  },
+  "contact": {
+    "title": "Lorem ipsum dolor sit",
+    "description": "Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus. Nulla convallis ipsum molestie nibh malesuada, ac malesuada leo volutpat."
+  },
+  "main": {
+    "title": "Lorem ipsum dolor sit amet",
+    "description": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur"
+  },
+  "about": {
+    "title": "About Us",
+    "description": "We create modern e-learning solutions that make education accessible, effective, and inspiring. Our platform empowers educators, learners, and organizations through digital tools, interactive courses, and automated certification of achievements.",
+    "media": "Our technology enables learning anytime and anywhere — all you need is an internet connection. The platform supports video lessons, interactive quizzes, webinars, and integration with LMS systems for a seamless and engaging learning experience.",
+    "main_title": "Our mission is to make knowledge accessible to everyone",
+    "main_description": "We believe that learning should be flexible, innovative, and results-oriented. That’s why we combine advanced educational technologies, automated knowledge assessment tools, and a smart certificate generation system that validates real achievements. Our team is committed to building an environment where everyone can learn, grow, and reach their full potential.",
+  "capabilities": {
+      "title": "Platform Capabilities",
+      "heading": "An Innovative Platform for Online Learning and Certification",
+      "description": "Our platform combines modern tools for distance learning, automated knowledge assessment, and fast generation of personalized certificates. It is suitable for both educational institutions and corporate training, helping to organize the learning process, track student progress, and validate achievements with official documents.",
+      "feature_title": "Automatic Certificate Generation",
+      "feature_description": "Upon course completion, the system automatically generates a personalized certificate with the instructor’s signature and the organization’s logo. This saves time and ensures a consistent professional standard for all graduates.",
+      "text_content": "The platform supports video lessons, interactive quizzes, forums for student-teacher communication, and detailed performance analytics. Administrators can easily create courses, upload materials, and monitor participant progress. The certification system guarantees document authenticity through unique identifiers and QR codes.",
+      "list_item": "Integration with LMS platforms, analytics tools, and external certification services."
+    },
+    "team": {
+      "title": "Our team",
+      "heading": "Duis aute irure dolor in",
+      "description": "Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus. Nulla convallis ipsum molestie nibh malesuada, ac malesuada leo volutpat. Donec porttitor euismod dignissim.",
+      "member_name": "Amanda Fisher",
+      "member_role": "lorem ipsum",
+      "member_description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod"
+    },
+    "partners": {
+      "title": "Our partners",
+      "heading": "Duis aute irure dolor in",
+      "description": "Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus. Nulla convallis ipsum molestie nibh malesuada, ac malesuada leo volutpat. Donec porttitor euismod dignissim."
+    },
+    "counters": {
+      "students": "students",
+      "courses": "courses",
+      "teachers": "teachers",
+      "certificates": "certificates"
+    }
+  },
+  "contacts": {
+    "title": "Contacts",
+    "main_title": "Lorem ipsum dolor",
+    "description": "Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus. Nulla convallis ipsum molestie nibh malesuada, ac malesuada leo volutpat. Nulla convallis ipsum molestie nibh malesuada, ac malesuada leo volutpat.",
+    "form_title": "Feedback form",
+    "form_heading": "Lorem ipsum dolor sit",
+    "form_description": "Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus. Nulla convallis ipsum molestie nibh malesuada, ac malesuada leo volutpat.",
+    "form": {
+      "name": "Name",
+      "name_placeholder": "Name",
+      "email": "Email",
+      "email_placeholder": "Email",
+      "message": "Message",
+      "message_placeholder": "Your message",
+      "submit": "Send"
+    }
+  },  "single_course": {
+    "title": "Duis aute irure dolor",
+    "module_minutes": "minutes",
+    "leave_comment": "Leave comment",
+    "cost": "Cost",
+    "start": "Start",
+    "students_joined": "{{count}}+ students joined",
+    "course_results": "As a result of taking the course you will get:",
+    "course_format": "Course format",
+    "course_format_description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed risus purus, mattis id nunc ut, hendrerit accumsan lectus.",
+    "course_program": "Course program",
+    "about_author": "About author",
+    "author_title": "Lorem ipsum dolor sit",
+    "author_description": "Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus. Nulla convallis ipsum molestie nibh malesuada, ac malesuada leo volutpat.",
+    "author_quote": "Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissium purus. Nulla convallis ipsum"
+  },
+  "footerDescription": "Interdum velit laoreet id donec ultrices tincidunt arcu. Tincidunt tortor aliquam nulla facilisi cras fermentum odio eu.",
+  "platformOnlineLearning": "Online learning platform",
+  "ctaGetStarted": "Get Started",
+  "founder": "Founder",
+  "whyUs": "Why Us",
+  "popularCourses": "Popular courses",
+  "moreCourses": "More courses",
+  "takeTest": "Take test",
+  "feedbackForm": "Feedback form",
+  "send": "Send",
+  "privacyPolicy": "Privacy Policy",
+  "moreDetails": "Learn more",  "testimonials": {
+    "subtitle": "Customer Reviews",
+    "title": "Duis aute irure dolor in reprehenderit in voluptat",
+    "description": "What our students say about their learning experience with us. Read real testimonials from successful course graduates.",
+    "banner": {
+      "title": "Ut enim ad minima veniam?",
+      "description": "Fusce venenatis tellus a felis scelerisque. venenatis tellus a felis scelerisque."
+    }
+  },
+  "advantages": {
+    "title": "Duis aute irure dolor in reprehenderit in voluptat"
+  },
+  "main_page_banner": {
+    "title": "Ut enim ad minima veniam?",
+    "description": "Fusce venenatis tellus a felis scelerisque. venenatis tellus a felis scelerisque."
+  },
+  "popular_courses": {
+    "description": "Excepteur sint occaecat cupidatat non proident",
+    "lessons": "Lessons {{count}}",
+    "students": "Students {{count}}",
+    "total_time": "{{hours}} h {{minutes}} min"
+  }
+}

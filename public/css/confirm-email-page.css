@@ -1,0 +1,17 @@
+#confirm-email-code {
+  border: 1px solid var(--white);
+  color: var(--white);
+  background-color: var(--transparent);
+}
+
+.empty-btn {
+  margin-top: 15px;
+}
+
+.text-button {
+  color: #a30049;
+}
+
+.text-button:hover {
+  cursor: pointer;
+}

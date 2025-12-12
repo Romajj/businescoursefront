@@ -1,0 +1,352 @@
+{
+  "": "",
+  "apiErrors": {
+    "userNotFound": "Користувача не знайдено",
+    "invalidLogin": "Неправильний логін",
+    "invalidPassword": "Неправильний пароль",
+    "userExists": "Користувач уже зареєстрований",
+    "recoveryCodeNotFound": "Для цієї електронної пошти не знайдено код відновлення",
+    "recoveryCodeProviderIncorrect": "Наданий код відновлення неправильний",
+    "incorrectData": "Неправильні дані",
+    "undefined": "Невідома помилка"
+  },
+  "header": {
+    "courses": "Курси",
+    "services": "Послуги",
+    "aboutus": "Про нас",
+    "certificates": "Сертифікати",
+    "feeds": "Відгуки",
+    "contacts": "Контакти",
+    "logout": "Вихід"
+  },
+  "auth": {
+    "email": "Електронна пошта",
+    "password": "Пароль",
+    "forgot_password": "Забули пароль?",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, consectetur adipiscing elit.",
+    "login": "Увійти",
+    "login_second": "Вхід",
+    "register": "Зареєструватися",
+    "create_account": "Створити аккаунт",
+    "continue": "Продовжити",
+    "continue_without_account": "Продовжити без реєстрації",
+    "success_registration": "Реєстрація успішна",
+    "confirm_password": "Підтвердіть пароль",
+    "account_type": "Тип облікового запису",
+    "account_type_placeholder": "Виберіть тип облікового запису",
+    "company_name": "Назва компанії",
+    "full_name": "Повне ім'я",
+    "age": "Вік",
+    "country": "Країна",
+    "activity_area": "Область діяльності",
+    "choose_country": "Виберіть країну із списку",
+    "no_choose": "Не вказано",
+    "phone": "Номер телефону",
+    "success_registration_title": "Дякуємо, що обрали нашу платформу!",
+    "go_to_profile": "Перейти в особистий кабінет",
+    "go_to_main": "На головну "
+  },
+  "confirm_email": {
+    "title": "Підтвердіть ваш Email",
+    "registration_code_sent": "На ваш email <b>{{email}}</b> було надіслано код для підтвердження реєстрації.",
+    "no_letter": "Не отримали листа?",
+    "resend": "Надіслати повторно",
+    "confirm_email_button": "Підтвердіть ваш Email"
+  },
+  "new_email": {
+    "title": "Новий email",
+    "enter_new_email": "Введіть новий email",
+    "send_code": "Надіслати код"
+  },
+  "errors": {
+    "required": "Заповніть, будь ласка, це поле",
+    "optionality": "Заповніть, будь ласка, це поле",
+    "email": "Неправильний email",
+    "confirm_password": "Паролі не співпадають",
+    "code_6_digits": "Код повинен складатись з 6 цифр",
+    "password_match": "Паролі не співпадають"
+  },
+  "resetPassword": {
+    "change_password": "Зміна паролю",
+    "enter_new_password_description": "Будь ласка, введіть новий пароль.",
+    "new_password": "Новий пароль",
+    "enter_new_password": "Введіть новий пароль",
+    "confirm_password_label": "Підтвердіть пароль",
+    "enter_confirm_password": "Введіть новий пароль ще раз",
+    "change_password_button": "Змінити пароль",
+    "enter_email_for_reset": "Введіть адресу електронної пошти, яка була вказана при реєстрації.",
+    "reset_password": "Змінити пароль",
+    "your_email": "Ваш email",
+    "password_changed_successfully": "Ваш пароль успішно змінено!",
+    "reset_code_sent": "На ваш email <b>{{email}}</b> було надіслано код для підтвердження зміни паролю."
+  },
+  "account": {
+    "my_profile": "Мій профіль",
+    "my_courses": "Мої курси",
+    "favorites": "Обране",
+    "my_certificates": "Мої сертифікати",
+    "subscriptions": "Підписки",
+    "personal_offers": "Аналітика навчання",
+    "logout": "Вихід",
+    "feedback": "Зворотній зв'язок",
+    "edit_profile": "Редагувати профіль",
+    "change_password": "Змінити пароль",
+    "delete_photo": "Видалити фото",
+    "calendar": "Календар",
+    "questionary": {
+      "title": "Привіт!",
+      "description": "Я Тетяна Вербіцька, засновниця онлайн платформи... Розкажи, будь ласка, детальніше про себе.",
+      "learn_from": "Звідки ви дізнались про сайт?",
+      "write_own": "Напишіть свій варіант",
+      "strong_sides": "Опишіть свої сильні сторони",
+      "improve": "Які особисті якості вам хотілось би покращити?"
+    },
+    "certificates": {
+      "empty_title": "У вас поки що немає сертифікатів",
+      "empty_description": "Lorem ipsum dolor sit amet, consectetur."
+    },
+    "courses": {
+      "empty_title": "У вас поки що немає жодного курсу",
+      "empty_description": "Lorem ipsum dolor sit amet, consectetur.",
+      "videos_completed": "{{completed}}/{{total}} відео переглянуто",
+      "modules":{
+        "description": "Опис",
+        "work_book": "Робочий зошит",
+        "test": "Тест",
+        "questions": "Питання для саморефлексії",
+        "materials": "Матеріали",        "modals":{
+          "option": "Варіант {{count}}",
+          "not_passed": "Тест не пройдено!",
+          "passed": "Тест пройдено!",
+          "result": "Ваш результат: {{count}}%",
+          "again": "Пройти повторно",
+          "plan_title": "Заплануйте lorem ipsum dolor",
+          "plan_steps": "Запланувати кроки",
+          "plan_next_step": "Запланувати наступний крок",
+          "test_result_title": "Результати тестування",
+          "test_result_description": "Ось ваші результати тестування. Для проходження тесту потрібно набрати щонайменше 70%."
+        }
+      },
+      "modals":{
+        "start_modal": {
+          "question_1": "Які у вас очікування від проходження курсу?",
+          "question_2": "Звідки ви дізнались про цей курс?",
+          "question_3": "Який рівень знань у вас уже є з цієї теми?",
+          "question_4": "Які конкретні знання  та навики хочете набути?",
+          "question_5": "Як будете застосовувати отримані знання та навики?"
+        },
+        "completed_modal": {
+          "question_1": "Наскільки курс відповідав вашим очікуванням та поставленим цілям?",
+          "question_2": "Які знання або навички ви отримали під час навчання, які вже можете застосовувати на практиці?",
+          "question_3": "Що сподобалося найбільше у процесі навчання (формат, матеріали, подача інформації)?",
+          "question_4": "Які аспекти курсу потребують покращення або доповнення?",
+          "question_5": "Чи порекомендуєте ви цей курс іншим? Якщо так, то чому?"
+        },        "completed_success_modal": {
+          "congratulations": "Вітаємо з завершенням курсу!",
+          "subtitle": "Lorem ipsum dolor sit amet, consectetur.",
+          "description": "Сертифікат про завершення курсу буде додано у ваш особистий кабінет в розділ Сертифікати",
+          "leave_review": "Залишити відгук"
+        },        "review_modal": {
+          "title": "Залишити відгук",
+          "description": "Будь ласка, поділіться своїм досвідом від проходження цього курсу. Ваш відгук допоможе іншим студентам.",
+          "question": "Як би ви оцінили цей курс загалом? Будь ласка, поділіться своїми думками та досвідом.",
+          "rating_label": "Загальна оцінка",
+          "submit": "Надіслати відгук",
+          "success_message": "Дякуємо за ваш відгук! Ваші коментарі були успішно надіслані."
+        }
+      }
+    },
+    "wishlist": {
+      "title": "Список бажань",
+      "empty_title": "Ваш список бажань пустий",
+      "empty_description": "Lorem ipsum dolor sit amet, consectetur."
+    },
+    "edit": {
+      "name": "Ім'я",
+      "name_placeholder": "Введіть ваше ім'я",
+      "description": "Опис",
+      "phone": "Номер телефону",
+      "country": "Країна",
+      "country_placeholder": "Ваша країна",
+      "activity_area": "Сфера діяльності",
+      "activity_area_placeholder": "Ваша сфера діяльності"
+    }
+  },
+  "catalogue": {
+    "main_block": {
+      "title": "Онлайн-платформа бізнес-курсів",
+      "description": "Наша платформа допомагає підприємцям, фахівцям та студентам розвивати практичні навички у сфері бізнесу, маркетингу, фінансів та менеджменту. Обирайте програму навчання, проходьте уроки у зручному форматі, виконуйте практичні завдання та застосовуйте отримані знання у власних проєктах."
+    },
+    "catalogue_block": {
+      "our_course": "Наші курси",
+      "categories": "Категорії",
+      "show_more": "Показати більше",
+      "courses_shown": "Показано {{from}} - {{to}} курсів з {{total}}",
+      "not_found": "Курси за даним фільтром не знайдено"
+    }
+  },
+  "Physical": "Фізична особа",
+  "Legal": "Юридична особа",
+  "Education": "Освіта",
+  "Healthcare": "Здоров'я та медицина",
+  "Finance": "Фінанси та банківська справа",
+  "Sales": "Торгівля та продажі",
+  "IT": "Інформаційні технології (ІТ)",
+  "Manufacturing": "Виробництво",
+  "Transportation": "Транспорт та логістика",
+  "Energy": "Енергетика",
+  "Construction": "Будівництво",
+  "ArtAndCulture": "Мистецтво та культура",
+  "RestaurantBusiness": "Ресторанний бізнес",
+  "Tourism": "Туризм",
+  "Law": "Юриспруденція",
+  "MarketingAndAdvertising": "Маркетинг та реклама",
+  "ScienceAndResearch": "Наука та дослідження",
+  "Friends": "Друзі",
+  "SocialNetworks": "Соціальні мережі",
+  "Google": "Google",
+  "Other": "Інше",
+  "general": {
+    "back": "Назад",
+    "name": "Ім'я",
+    "email": "Email",
+    "message": "Повідомлення",
+    "more": "Детальніше",
+    "catalog": "Каталог",
+    "send": "Відправити",
+    "skip": "Пропустити",
+    "download": "Завантажити",
+    "continue": "Продовжити",
+    "save": "Зберегти",
+    "close": "Закрити",
+    "delete": "Видалити",
+    "yes": "Так",
+    "no": "Ні",
+    "your_message": "Ваше повідомлення",
+    "apply": "Застосувати",
+    "reset": "Скинути"
+  },
+  "banner": {
+    "title": "Lorem ipsum dolor sit amet",
+    "description": "Interdum velit laoreet id donec ultrices tincidunt arcu. Tincidunt tortor aliquam nulla facilisi cras fermentum odio eu.",
+    "button": "Lorem ipsum"
+  },
+  "feedback_modal": {
+    "name": "Ваше ім'я",
+    "email": "Ваш email",
+    "message": "Ваше повідомлення"
+  },
+  "thank_modal": {
+    "thank-you": "Дякуємо!",
+    "thank-you-text": "Lorem ipsum dolor sit amet, consectetur.",
+    "thank-you-title": "Lorem ipsum dolor sit amet, consectetur."
+  },
+  "contact": {
+    "title": "Lorem ipsum dolor sit",
+    "description": "Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus. Nulla convallis ipsum molestie nibh malesuada, ac malesuada leo volutpat."
+  },
+  "main": {
+    "title": "Lorem ipsum dolor sit amet",
+    "description": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur"
+  },  "testimonials": {
+    "subtitle": "Відгуки клієнтів",
+  "title": "Що говорять наші студенти про навчання з нами",
+  "description": "Дізнайтеся, як наші курси допомогли студентам досягти професійного зростання. Читайте реальні історії та відгуки випускників, які здобули нові знання, підвищили кваліфікацію та відкрили нові можливості для кар’єри.",
+  "banner": {
+      "title": "Ut enim ad minima veniam?",
+      "description": "Fusce venenatis tellus a felis scelerisque. venenatis tellus a felis scelerisque."
+    }
+  },
+  "advantages": {
+    "title": "Duis aute irure dolor in reprehenderit in voluptat"
+  },
+  "main_page_banner": {
+    "title": "Ut enim ad minima veniam?",
+    "description": "Fusce venenatis tellus a felis scelerisque. venenatis tellus a felis scelerisque."
+  },
+  "popular_courses": {
+    "description": "Excepteur sint occaecat cupidatat non proident",
+    "lessons": "Уроків {{count}}",
+    "students": "Студентів {{count}}",
+    "total_time": "{{hours}} год {{minutes}} хв"
+  },
+  "footerDescription": "Interdum velit laoreet id donec ultrices tincidunt arcu. Tincidunt tortor aliquam nulla facilisi cras fermentum odio eu.",
+  "platformOnlineLearning": "Платформа для навчання онлайн",
+  "ctaGetStarted": "Почати зараз",
+  "founder": "Засновник",
+  "whyUs": "Чому ми",
+  "popularCourses": "Популярні курси",
+  "moreCourses": "Більше курсів",
+  "takeTest": "Пройти тест",
+  "feedbackForm": "Форма зворотнього зв’язку",
+  "send": "Відправити",
+  "privacyPolicy": "Політика конфіденційності",
+  "moreDetails": "Детальніше",
+  "contacts": {
+    "title": "Контакти",
+    "main_title": "Lorem ipsum dolor",
+    "description": "Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus. Nulla convallis ipsum molestie nibh malesuada, ac malesuada leo volutpat. Nulla convallis ipsum molestie nibh malesuada, ac malesuada leo volutpat.",
+    "form_title": "Форма зворотнього зв'язку",
+    "form_heading": "Lorem ipsum dolor sit",
+    "form_description": "Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus. Nulla convallis ipsum molestie nibh malesuada, ac malesuada leo volutpat.",
+    "form": {
+      "name": "Ім'я",
+      "name_placeholder": "Ім'я",
+      "email": "Email",
+      "email_placeholder": "Email",
+      "message": "Повідомлення",
+      "message_placeholder": "Ваше повідомлення",
+      "submit": "Відправити"
+    }
+  },
+  "about": {
+    "title": "Про нас",
+    "description": "Ми створюємо сучасні рішення для онлайн-освіти, щоб зробити навчання доступним, ефективним і надихаючим. Наша платформа допомагає викладачам, студентам і компаніям розвиватися через цифрові інструменти, інтерактивні курси та автоматичну сертифікацію досягнень.",
+    "media": "Наші технології дозволяють проводити навчання будь-де й будь-коли — усе, що потрібно, це доступ до Інтернету. Ми підтримуємо відеоуроки, тести, вебінари та інтеграцію з LMS-системами для зручності користувачів.",
+    "main_title": "Місія нашої платформи — зробити знання доступними для кожного",
+    "main_description": "Ми віримо, що навчання має бути гнучким, інноваційним і результативним. Тому ми поєднуємо сучасні освітні технології, автоматизовані інструменти контролю знань та систему генерації сертифікатів, які підтверджують реальні досягнення. Наша команда прагне створити середовище, де кожен користувач може вчитися, зростати й досягати нових професійних цілей.",
+  "capabilities": {
+      "title": "Можливості платформи",
+      "heading": "Інноваційна платформа для онлайн-навчання та сертифікації",
+      "description": "Наша платформа об’єднує сучасні інструменти дистанційного навчання, автоматизацію перевірки знань та швидке створення персоналізованих сертифікатів. Вона підходить як для освітніх установ, так і для корпоративного навчання, допомагаючи організувати процес навчання, контролювати прогрес студентів і підтверджувати досягнення офіційними документами.",
+      "feature_title": "Автоматична генерація сертифікатів",
+      "feature_description": "Після завершення курсу система автоматично створює іменний сертифікат із підписом викладача та логотипом організації. Це економить час і забезпечує єдиний професійний стандарт для всіх випускників.",
+      "text_content": "Платформа підтримує відеоуроки, інтерактивні тести, форуми для спілкування студентів і викладачів, а також детальну аналітику результатів. Адміністратори можуть легко створювати курси, додавати матеріали та відстежувати успішність учасників. Система сертифікації гарантує достовірність документів через унікальні ідентифікатори та QR-коди.",
+      "list_item": "Можливість інтеграції з LMS-системами, аналітикою та зовнішніми сервісами сертифікації."
+    },
+    "team": {
+      "title": "Наша команда",
+      "heading": "Duis aute irure dolor in",
+      "description": "Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus. Nulla convallis ipsum molestie nibh malesuada, ac malesuada leo volutpat. Donec porttitor euismod dignissim.",
+      "member_name": "Amanda Fisher",
+      "member_role": "lorem ipsum",
+      "member_description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod"
+    },
+    "partners": {
+      "title": "Наші партнери",
+      "heading": "Duis aute irure dolor in",
+      "description": "Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus. Nulla convallis ipsum molestie nibh malesuada, ac malesuada leo volutpat. Donec porttitor euismod dignissim."
+    },
+    "counters": {
+      "students": "студентів",
+      "courses": "курсів",
+      "teachers": "викладачів",      "certificates": "сертифікатів"
+    }
+  },
+  "single_course": {
+    "title": "Duis aute irure dolor",
+    "module_minutes": "хвилин",
+    "leave_comment": "Залишити коментар",
+    "cost": "Вартість",
+    "start": "Почати",
+    "students_joined": "{{count}}+ студентів приєдналось",
+    "course_results": "В результаті проходження курсу ви отримаєте:",
+    "course_format": "Формат курсу",
+    "course_format_description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed risus purus, mattis id nunc ut, hendrerit accumsan lectus.",
+    "course_program": "Програма курсу",
+    "about_author": "Про автора",
+    "author_title": "Lorem ipsum dolor sit",
+    "author_description": "Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus. Nulla convallis ipsum molestie nibh malesuada, ac malesuada leo volutpat.",
+    "author_quote": "Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus. Nulla convallis ipsum"
+  }
+}

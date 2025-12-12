@@ -1,0 +1,352 @@
+{
+  "": "",
+  "apiErrors": {
+    "userNotFound": "Użytkownik nie znaleziony",
+    "invalidLogin": "Nieprawidłowy login",
+    "invalidPassword": "Nieprawidłowe hasło",
+    "userExists": "Użytkownik już zarejestrowany",
+    "recoveryCodeNotFound": "Nie znaleziono kodu odzyskiwania dla tego adresu email",
+    "recoveryCodeProviderIncorrect": "Podany kod odzyskiwania jest nieprawidłowy",
+    "incorrectData": "Nieprawidłowe dane",
+    "undefined": "Nieznany błąd"
+  },
+  "header": {
+    "courses": "Kursy",
+    "services": "Usługi",
+    "aboutus": "O nas",
+    "certificates": "Certyfikaty",
+    "feeds": "Opinie",
+    "contacts": "Kontakty",
+    "logout": "Wyloguj"
+  },
+  "errors": {
+    "required": "Proszę wypełnić to pole",
+    "optionality": "Proszę wypełnić to pole",
+    "email": "Nieprawidłowy email",
+    "confirm_password": "Hasła nie są takie same",
+    "code_6_digits": "Kod musi składać się z 6 cyfr",
+    "password_match": "Hasła nie pasują do siebie"
+  },
+  "auth": {
+    "email": "E-mail",
+    "password": "Hasło",
+    "forgot_password": "Zapomniałeś hasła?",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, consectetur adipiscing elit.",
+    "login": "Zaloguj się",
+    "login_second": "Logowanie",
+    "register": "Zarejestruj się",
+    "create_account": "Utwórz konto",
+    "continue": "Kontynuuj",
+    "continue_without_account": "Kontynuuj bez rejestracji",
+    "success_registration": "Rejestracja zakończona sukcesem",
+    "confirm_password": "Potwierdź hasło",
+    "account_type": "Typ konta",
+    "account_type_placeholder": "Wybierz typ konta",
+    "company_name": "Nazwa firmy",
+    "full_name": "Pełne imię i nazwisko",
+    "age": "Wiek",
+    "country": "Kraj",
+    "activity_area": "Obszar działalności",
+    "choose_country": "Wybierz kraj z listy",
+    "no_choose": "Nie określono",
+    "phone": "Numer telefonu",
+    "success_registration_title": "Dziękujemy za wybór naszej platformy!",
+    "go_to_profile": "Przejdź do profilu",
+    "go_to_main": "Przejdź do strony głównej"
+  },
+  "confirm_email": {
+    "title": "Potwierdź swój Email",
+    "registration_code_sent": "Na twój adres email <b>{{email}}</b> został wysłany kod w celu potwierdzenia rejestracji.",
+    "no_letter": "Nie otrzymałeś wiadomości?",
+    "resend": "Wyślij ponownie",
+    "confirm_email_button": "Potwierdź swój Email"
+  },
+  "new_email": {
+    "title": "Nowy email",
+    "enter_new_email": "Wprowadź nowy email",
+    "send_code": "Wyślij kod"
+  },
+  "resetPassword": {
+    "change_password": "Zmiana hasła",
+    "enter_new_password_description": "Proszę wprowadzić nowe hasło.",
+    "new_password": "Nowe hasło",
+    "enter_new_password": "Wprowadź nowe hasło",
+    "confirm_password_label": "Potwierdź hasło",
+    "enter_confirm_password": "Wprowadź nowe hasło ponownie",
+    "change_password_button": "Zmień hasło",
+    "enter_email_for_reset": "Wprowadź adres e-mail użyty podczas rejestracji.",
+    "reset_password": "Zmień hasło",
+    "your_email": "Twój email",
+    "password_changed_successfully": "Twoje hasło zostało pomyślnie zmienione!",
+    "reset_code_sent": "Na twój adres email <b>{{email}}</b> został wysłany kod w celu potwierdzenia zmiany hasła."
+  },
+  "account": {
+    "my_profile": "Mój profil",
+    "my_courses": "Moje kursy",
+    "favorites": "Ulubione",
+    "my_certificates": "Moje certyfikaty",
+    "subscriptions": "Subskrypcje",
+    "personal_offers": "Osobiste oferty",
+    "logout": "Wyloguj",
+    "feedback": "Opinie",
+    "calendar": "Kalendarz",
+    "questionary": {
+      "title": "Cześć!",
+      "description": "Jestem Tetiana Verbitska, założycielka platformy online... Opowiedz nam więcej o sobie.",
+      "learn_from": "Skąd dowiedziałeś się o stronie?",
+      "write_own": "Napisz własną odpowiedź",
+      "strong_sides": "Opisz swoje mocne strony",
+      "improve": "Które cechy osobiste chciałbyś poprawić?"
+    },
+    "certificates": {
+      "empty_title": "Na razie nie masz certyfikatów",
+      "empty_description": "Lorem ipsum dolor sit amet, consectetur."
+    },
+    "courses": {
+      "empty_title": "Na razie nie masz żadnych kursów",
+      "empty_description": "Lorem ipsum dolor sit amet, consectetur.",
+      "videos_completed": "{{completed}}/{{total}} wideo zakończonych",
+      "modules":{
+        "description": "Opis",
+        "work_book": "Zeszyt ćwiczeń",
+        "test": "Test",
+        "questions": "Pytania do autorefleksji",
+        "materials": "Materiały",        "modals":{
+          "option": "Wariant {{count}}",
+          "not_passed": "Test nie powiódł się!",
+          "passed": "Test zdany!",
+          "result": "Twój wynik: {{count}}%",
+          "again": "Ponowne podejście do testu",
+          "plan_title": "Zaplanuj lorem ipsum dolor",
+          "plan_steps": "Zaplanuj kroki",
+          "plan_next_step": "Zaplanuj następny krok",
+          "test_result_title": "Wyniki testu",
+          "test_result_description": "Oto wyniki Twojego testu. Aby zaliczyć test, musisz uzyskać co najmniej 70%."
+        }
+      },
+      "modals": {
+        "start_modal": {
+          "question_1": "Jakie są Twoje oczekiwania względem uczestnictwa w kursie?",
+          "question_2": "Skąd dowiedziałeś się o tym kursie?",
+          "question_3": "Jaki poziom wiedzy już posiadasz na ten temat?",
+          "question_4": "Jaką konkretną wiedzę i umiejętności chcesz zdobyć?",
+          "question_5": "Jak planujesz wykorzystać zdobytą wiedzę i umiejętności?"
+        },
+        "completed_modal": {
+          "question_1": "Na ile kurs spełnił Twoje oczekiwania i postawione cele?",
+          "question_2": "Jakie umiejętności lub wiedzę zdobyłeś podczas kursu, które już możesz zastosować w praktyce?",
+          "question_3": "Co najbardziej podobało Ci się podczas nauki (format, materiały, sposób przekazu informacji)?",
+          "question_4": "Które aspekty kursu wymagają poprawy lub uzupełnienia?",
+          "question_5": "Czy poleciłbyś ten kurs innym? Jeśli tak, to dlaczego?"
+        },        "completed_success_modal": {
+            "congratulations": "Gratulujemy ukończenia kursu!",
+            "subtitle": "Lorem ipsum dolor sit amet, consectetur.",
+            "description": "Certyfikat ukończenia kursu zostanie dodany do Twojego konta w zakładce Certyfikaty",
+            "leave_review": "Dodaj opinię"
+        },        "review_modal": {
+            "title": "Dodaj opinię",
+            "description": "Podziel się swoimi doświadczeniami z tego kursu. Twoja opinia pomoże innym studentom.",
+            "question": "Jak oceniłbyś ten kurs ogólnie? Podziel się swoimi przemyśleniami i doświadczeniami.",
+            "rating_label": "Ogólna ocena",
+            "submit": "Wyślij opinię",
+            "success_message": "Dziękujemy za Twoją opinię! Twój komentarz został pomyślnie przesłany."
+        }
+      }
+    },
+    "wishlist": {
+      "title": "Lista życzeń",
+      "empty_title": "Twoja lista życzeń jest pusta",
+      "empty_description": "Lorem ipsum dolor sit amet, consectetur."
+    },
+    "edit": {
+      "name": "Imię",
+      "name_placeholder": "Wpisz swoje imię",
+      "description": "Opis",
+      "phone": "Numer telefonu",
+      "country": "Kraj",
+      "country_placeholder": "Twój kraj",
+      "activity_area": "Obszar aktywności",
+      "activity_area_placeholder": "Twój obszar aktywności"
+    },
+    "edit_profile": "Edytuj profil",
+    "change_password": "Zmień hasło",
+    "delete_photo": "Usuń zdjęcie"
+  },
+  "catalogue": {
+    "main_block": {
+      "title": "Lorem ipsum dolor",
+      "description": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."
+    },
+    "catalogue_block": {
+      "our_course": "Nasze kursy",
+      "categories": "Kategorie",
+      "show_more": "Pokaż więcej",
+      "courses_shown": "Wyświetlono {{from}} - {{to}} kursów z {{total}}",
+      "not_found": "Nie znaleziono kursów dla wybranego filtra"
+    }
+  },
+  "Physical": "Osoba fizyczna",
+  "Legal": "Osoba prawna",
+  "Education": "Edukacja",
+  "Healthcare": "Opieka zdrowotna",
+  "Finance": "Finanse i bankowość",
+  "Sales": "Handel i sprzedaż",
+  "IT": "Technologie informacyjne (IT)",
+  "Manufacturing": "Produkcja",
+  "Transportation": "Transport i logistyka",
+  "Energy": "Energia",
+  "Construction": "Budownictwo",
+  "ArtAndCulture": "Sztuka i kultura",
+  "RestaurantBusiness": "Branża gastronomiczna",
+  "Tourism": "Turystyka",
+  "Law": "Prawo",
+  "MarketingAndAdvertising": "Marketing i reklama",
+  "ScienceAndResearch": "Nauka i badania",
+  "Friends": "Znajomi",
+  "SocialNetworks": "Sieci społecznościowe",
+  "Google": "Google",
+  "Other": "Inne",
+  "general": {
+    "back": "Wstecz",
+    "name": "Imię",
+    "email": "E-mail",
+    "message": "Wiadomość",
+    "more": "Więcej",
+    "catalog": "Katalog",
+    "send": "Wyślij",
+    "skip": "Pomiń",
+    "download": "Pobierz",
+    "continue": "Kontynuuj",
+    "save": "Zapisz",
+    "close": "Zamknij",
+    "delete": "Usuń",
+    "yes": "Tak",
+    "no": "Nie",
+    "your_message": "Twoja wiadomość",
+    "apply": "Zastosuj",
+    "reset": "Resetuj"
+  },
+  "banner": {
+    "title": "Lorem ipsum dolor sit amet",
+    "description": "Interdum velit laoreet id donec ultrices tincidunt arcu. Tincidunt tortor aliquam nulla facilisi cras fermentum odio eu.",
+    "button": "Lorem ipsum"
+  },
+  "feedback_modal": {
+    "name": "Twoje imię",
+    "email": "Twój email",
+    "message": "Twoja wiadomość"
+  },
+  "thank_modal": {
+    "thank-you": "Dziękuję!",
+    "thank-you-text": "Lorem ipsum dolor sit amet, consectetur.",
+    "thank-you-title": "Lorem ipsum dolor sit amet, consectetur."
+  },
+  "contact": {
+    "title": "Lorem ipsum dolor sit",
+    "description": "Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus. Nulla convallis ipsum molestie nibh malesuada, ac malesuada leo volutpat."
+  },
+  "main": {
+    "title": "Lorem ipsum dolor sit amet",
+    "description": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur"
+  },  "testimonials": {
+    "subtitle": "Opinie klientów",
+    "title": "Duis aute irure dolor in reprehenderit in voluptat",
+    "description": "Co nasi studenci mówią o swoich doświadczeniach edukacyjnych z nami. Przeczytaj prawdziwe opinie od odnoszących sukcesy absolwentów kursów.",
+    "banner": {
+      "title": "Ut enim ad minima veniam?",
+      "description": "Fusce venenatis tellus a felis scelerisque. venenatis tellus a felis scelerisque."
+    }
+  },
+  "advantages": {
+    "title": "Duis aute irure dolor in reprehenderit in voluptat"
+  },
+  "main_page_banner": {
+    "title": "Ut enim ad minima veniam?",
+    "description": "Fusce venenatis tellus a felis scelerisque. venenatis tellus a felis scelerisque."
+  },
+  "popular_courses": {
+    "description": "Excepteur sint occaecat cupidatat non proident",
+    "lessons": "Lekcji {{count}}",
+    "students": "Studentów {{count}}",
+    "total_time": "{{hours}} godz {{minutes}} min"
+  },
+  "footerDescription": "Interdum velit laoreet id donec ultrices tincidunt arcu. Tincidunt tortor aliquam nulla facilisi cras fermentum odio eu.",
+  "platformOnlineLearning": "Platforma do nauki online",
+  "ctaGetStarted": "Rozpocznij teraz",
+  "founder": "Założyciel",
+  "whyUs": "Dlaczego my",
+  "popularCourses": "Popularne kursy",
+  "moreCourses": "Więcej kursów",
+  "takeTest": "Przejdź do testu",
+  "feedbackForm": "Formularz opinii",
+  "send": "Wyślij",
+  "privacyPolicy": "Polityka prywatności",
+  "moreDetails": "Szczegóły",
+  "contacts": {
+    "title": "Kontakty",
+    "main_title": "Lorem ipsum dolor",
+    "description": "Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus. Nulla convallis ipsum molestie nibh malesuada, ac malesuada leo volutpat. Nulla convallis ipsum molestie nibh malesuada, ac malesuada leo volutpat.",
+    "form_title": "Formularz opinii",
+    "form_heading": "Lorem ipsum dolor sit",
+    "form_description": "Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus. Nulla convallis ipsum molestie nibh malesuada, ac malesuada leo volutpat.",
+    "form": {
+      "name": "Imię",
+      "name_placeholder": "Imię",
+      "email": "E-mail",
+      "email_placeholder": "E-mail",
+      "message": "Wiadomość",
+      "message_placeholder": "Twoja wiadomość",
+      "submit": "Wyślij"
+    }
+  },
+  "about": {
+    "title": "O nas",
+    "description": "Tworzymy nowoczesne rozwiązania do nauki online, które sprawiają, że edukacja staje się dostępna, skuteczna i inspirująca. Nasza platforma wspiera nauczycieli, uczniów i organizacje dzięki cyfrowym narzędziom, interaktywnym kursom i automatycznej certyfikacji osiągnięć.",
+    "media": "Nasza technologia umożliwia naukę w dowolnym miejscu i czasie — wystarczy połączenie z Internetem. Platforma obsługuje lekcje wideo, interaktywne testy, webinary oraz integrację z systemami LMS, zapewniając nowoczesne i przyjazne doświadczenie edukacyjne.",
+    "main_title": "Naszą misją jest udostępnianie wiedzy każdemu",
+    "main_description": "Wierzymy, że nauka powinna być elastyczna, innowacyjna i nastawiona na efekty. Dlatego łączymy zaawansowane technologie edukacyjne, zautomatyzowane narzędzia oceny wiedzy oraz inteligentny system certyfikacji potwierdzający realne osiągnięcia. Nasz zespół dąży do stworzenia środowiska, w którym każdy może się rozwijać i osiągać swój pełny potencjał.",
+  "capabilities": {
+      "title": "Możliwości platformy",
+      "heading": "Innowacyjna platforma do nauki online i certyfikacji",
+      "description": "Nasza platforma łączy nowoczesne narzędzia do nauki zdalnej, automatyczną weryfikację wiedzy oraz szybkie generowanie spersonalizowanych certyfikatów. Doskonale sprawdza się zarówno w instytucjach edukacyjnych, jak i w szkoleniach korporacyjnych, pomagając organizować proces nauczania, monitorować postępy uczestników i potwierdzać osiągnięcia oficjalnymi dokumentami.",
+      "feature_title": "Automatyczne generowanie certyfikatów",
+      "feature_description": "Po ukończeniu kursu system automatycznie tworzy imienny certyfikat z podpisem instruktora i logo organizacji. Oszczędza to czas i zapewnia jednolity profesjonalny standard dla wszystkich uczestników.",
+      "text_content": "Platforma obsługuje lekcje wideo, interaktywne testy, fora do komunikacji między studentami i wykładowcami oraz szczegółową analizę wyników. Administratorzy mogą łatwo tworzyć kursy, dodawać materiały i śledzić postępy uczestników. System certyfikacji gwarantuje autentyczność dokumentów dzięki unikalnym identyfikatorom i kodom QR.",
+      "list_item": "Możliwość integracji z systemami LMS, narzędziami analitycznymi i zewnętrznymi usługami certyfikacyjnymi."
+    },
+    "team": {
+      "title": "Nasz zespół",
+      "heading": "Duis aute irure dolor in",
+      "description": "Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus. Nulla convallis ipsum molestie nibh malesuada, ac malesuada leo volutpat. Donec porttitor euismod dignissim.",
+      "member_name": "Amanda Fisher",
+      "member_role": "lorem ipsum",
+      "member_description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod"
+    },
+    "partners": {
+      "title": "Nasi partnerzy",
+      "heading": "Duis aute irure dolor in",
+      "description": "Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus. Nulla convallis ipsum molestie nibh malesuada, ac malesuada leo volutpat. Donec porttitor euismod dignissim."
+    },
+    "counters": {
+      "students": "studentów",
+      "courses": "kursów",
+      "teachers": "nauczycieli",      "certificates": "certyfikatów"
+    }
+  },
+  "single_course": {
+    "title": "Duis aute irure dolor",
+    "module_minutes": "minuty",
+    "leave_comment": "Zostaw komentarz",
+    "cost": "Koszt",
+    "start": "Rozpocznij",
+    "students_joined": "{{count}}+ studentów dołączyło",
+    "course_results": "W wyniku ukończenia kursu otrzymasz:",
+    "course_format": "Format kursu",
+    "course_format_description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed risus purus, mattis id nunc ut, hendrerit accumsan lectus.",
+    "course_program": "Program kursu",
+    "about_author": "O autorze",
+    "author_title": "Lorem ipsum dolor sit",
+    "author_description": "Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus. Nulla convallis ipsum molestie nibh malesuada, ac malesuada leo volutpat.",
+    "author_quote": "Donec porttitor euismod dignissim. Nullam a lacinia ipsum, nec dignissim purus. Nulla convallis ipsum"
+  }
+}
